@@ -32,7 +32,8 @@ Funkcja została przetestowana następującymi przypadkami:
 * test_input4 = '1\*x\*\*2 + 4\*x + 4'
 * test_input5 = '1\*x\*\*2 + 4' 
 
-
+## Uwaga!
+Funkcja nie działa dla wielomianów stopnia 1 z racji na ich oczywistą własność pierwiastka. (oraz spory problem z implementacją funkcji parsującej)
 
 
 
